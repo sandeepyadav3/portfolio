@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sandeep Pala - Portfolio</title>
+    <title>Sandeep Pala - Senior Software Engineer</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,18 +14,20 @@
         <nav>
             <ul>
                 <li><a href="#about">About</a></li>
-                <!-- <li><a href="#skills">Skills</a></li> -->
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle" aria-label="Toggle Dark Mode">☀️</button></li>
             </ul>
         </nav>
         <div class="header-content">
-            <img src="Image.jpg" alt="Sandeep Pala" id="profile-pic">
+            
             <div class="header-text">
+				<img src="Image.jpg" alt="Sandeep Pala" id="profile-pic">
                 <h1>Sandeep Pala</h1>
-                <h2>Software Engineer</h2>
-                <a href="https://ai-playground-36ww.onrender.com/" target="_blank" style="display: inline-block; margin-top: 15px; padding: 10px 20px; background-color: #007BFF; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; border: 2px solid #007BFF; transition: 0.3s;">Live App: AI Playground</a>
+                <h2>Senior Full-Stack & AI Systems Engineer</h2>
+                <a href="https://ai-playground-36ww.onrender.com/" target="_blank" class="cta-btn" onclick="alert('Heads up: This app runs on free tier resources and spins down after inactivity. It might take 50+ seconds to load the first time. Thanks for your patience!');">Live App: AI Playground</a>
             </div>
         </div>
     </header>
@@ -33,25 +35,9 @@
     <section id="about">
         <h2>About Me</h2>
         <div class="container about-content">
-            <p><b>Software Engineer building scalable end-to-end systems in fast-moving startup environments. I specialize in high-ownership 0->1 product development and cloud-native architecture.</b></p>
+            <p>Senior Full-Stack & AI Systems Engineer with 5+ years of experience building highly concurrent distributed systems, scalable cloud infrastructure, and modern LLM-powered applications. Proven track record of leading 0→1 product development, managing engineering teams, and architecting mission-critical platforms that generate $450K+ in ARR.</p>
         </div>
     </section>
-
-    <!-- <section id="skills">
-        <h2>Skills</h2>
-        <div class="skills-container">
-            <div class="skill-ring" data-skill="Java" data-level="95"></div>
-            <div class="skill-ring" data-skill="Python" data-level="90"></div>
-            <div class="skill-ring" data-skill="Ruby" data-level="95"></div>
-            <div class="skill-ring" data-skill="Go" data-level="75"></div>
-            <div class="skill-ring" data-skill="Vue JS" data-level="90"></div>
-            <div class="skill-ring" data-skill="Typescript" data-level="85"></div>
-            <div class="skill-ring" data-skill="React JS" data-level="75"></div>
-            <div class="skill-ring" data-skill="MySQL" data-level="95"></div>
-            <div class="skill-ring" data-skill="AWS" data-level="80"></div>
-            <div class="skill-ring" data-skill="GCP" data-level="95"></div>
-        </div>
-    </section> -->
 
     <section id="experience">
         <h2>Work Experience</h2>
@@ -62,7 +48,7 @@
                     <div class="timeline-dot"></div>
                     <div class="timeline-header">
                         <div class="timeline-title">
-                            <h3>Software Engineer</h3>
+                            <h3>Software Engineer (Technical Lead)</h3>
                             <h4>ProDIGIQ Inc.</h4>
                         </div>
                         <div class="timeline-meta">
@@ -72,21 +58,13 @@
                     </div>
                     <div class="timeline-content">
                         <ul>
-                            <li>Led 0-1 architecture and development of a mission-critical airport gate operations platform for a major enterprise client, owning design, backend services, infrastructure, and deployment.</li>
-                            <li>Designed and implemented scalable microservices architecture integrating FAA systems, payment gateways, lease/financial systems, and real-time flight management services.</li>
-                            <li>Improved backend performance by 3x by optimizing service communication, database queries, and processing workflows, eliminating recurring production slowdowns.</li>
-                            <li>Automated legacy module migration process, reducing engineering time from 12-16 hours to under 2 minutes.</li>
-                            <li>Architected and managed company-wide AWS cloud infrastructure (EC2, S3, VPC, CodeDeploy), Git version control, reverse proxies (Nginx), and production environments.</li>
-                            <li>Introduced AI-driven and automation-focused product improvements, reducing new-client onboarding effort by ~4 engineering hours per deployment.</li>
+                            <li>Architected and launched a multi-tenant airport gate operations and billing platform from 0→1, scaling to $450K+ ARR within 12 months.</li>
+                            <li>Designed real-time flight ingestion and event-driven services using RabbitMQ, WebSockets, and AWS to support live operational workflows and external data feeds.</li>
+                            <li>Built React/TypeScript operational dashboards with real-time WebSocket updates, delivering sub-2-second chart rendering across 100K+ concurrent records.</li>
+                            <li>Refactored Ruby on Rails backend services and optimized PostgreSQL queries, increasing system throughput 3x and reducing API latency by 25%.</li>
+                            <li>Engineered automated LLM data extraction pipelines using AWS Bedrock, cutting legacy document ingestion from multi-hour workflows to under 60 seconds (~98% reduction).</li>
+                            <li>Led a 4-person engineering team, owning AWS infrastructure (VPC, GitLab CI/CD, Nginx) for zero-downtime releases and introducing TDD practices that reduced post-release defects by 30%.</li>
                         </ul>
-                        <div class="skill-tags">
-                            <span class="skill-tag">#Web Hooks & Sockets</span>
-                            <span class="skill-tag">#AWS</span>
-                            <span class="skill-tag">#AI/ML Tools</span>
-                            <span class="skill-tag">#Microservices</span>
-                            <span class="skill-tag">#Nginx</span>
-                            <span class="skill-tag">#SystemOptimization</span>
-                        </div>
                     </div>
                 </div>
 
@@ -104,16 +82,8 @@
                     </div>
                     <div class="timeline-content">
                         <ul>
-                            <li>Developed and shipped production features for a large-scale education planning platform used by teachers and students.</li>
-                            <li>Built class scheduler, messaging system, calendar modules, and assignment workflows using Vue.js, Vuex, and REST APIs.</li>
-                            <li>Collaborated cross-functionally in agile sprints to deliver features under tight timelines.</li>
+                            <li>Built production scheduling and messaging features using Vue.js, TypeScript, Vuex, and REST APIs, improving task completion time 15% and reducing support workload 20% through automated data synchronization.</li>
                         </ul>
-                        <div class="skill-tags">
-                            <span class="skill-tag">#Vue.js</span>
-                            <span class="skill-tag">#REST APIs</span>
-                            <span class="skill-tag">#Vuex</span>
-                            <span class="skill-tag">#Agile</span>
-                        </div>
                     </div>
                 </div>
 
@@ -131,18 +101,9 @@
                     </div>
                     <div class="timeline-content">
                         <ul>
-                            <li>Contributed to full lifecycle development of enterprise supply-chain automation platform.</li>
-                            <li>Integrated Google Cloud Vision API for automated document extraction and invoice generation.</li>
-                            <li>Designed REST-based microservices to support scalable document processing workflows.</li>
-                            <li>Optimized core algorithms, improving system performance by ~50%.</li>
-                            <li>Mentored junior engineers and conducted structured code reviews.</li>
+                            <li>Developed automated supply-chain processing workflows using Java and Python, improving invoice validation and document processing speeds by 60%.</li>
+                            <li>Integrated Google Cloud Vision API to replace legacy Java-based OCR logic for document extraction, reducing receipt parsing time from 27 seconds to 3 seconds per document (~89% improvement).</li>
                         </ul>
-                        <div class="skill-tags">
-                            <span class="skill-tag">#Google Cloud</span>
-                            <span class="skill-tag">#Microservices</span>
-                            <span class="skill-tag">#REST APIs</span>
-                            <span class="skill-tag">#Performance Tuning</span>
-                        </div>
                     </div>
                 </div>
 
@@ -151,34 +112,170 @@
     </section>
 
     <section id="projects">
-        <h2>Projects</h2>
-        <div class="project-gallery">
-            <div class="slide active">
-                <h3>AI Playground</h3>
-                <a href="https://github.com/sandeepyadav3/AI-Playground" target="_blank">View GitHub</a>
-                <a href="https://ai-playground-36ww.onrender.com/" target="_blank">Live App</a>
-                <p>Built an AI arena where open-source large language models play Four-in-a-Row against each other. Models can be selected for each side, with support for stepping through individual moves or running complete games.</p>
+		<div class="container">
+			<h2>Flagship Engineering</h2>
+			<p class="section-subtext">Deep-dives into distributed architectures, real-time streaming, and LLM evaluation pipelines.</p>
+
+			<div class="case-studies">
+				
+				<article class="case-study-card">
+					<div class="case-study-header">
+						<span class="project-badge">Enterprise Distributed System</span>
+						<h3>Multi-Tenant Airport Gate Operations & Real-Time Engine</h3>
+						<div class="project-tech">Ruby on Rails · PostgreSQL · Redis · RabbitMQ · WebSockets · AWS</div>
+					</div>
+					
+					<div class="case-study-body">
+						<div class="case-study-column">
+							<h4>The Architectural Challenge</h4>
+							<p>Airports need instant gate updates across multiple teams (dispatch, handlers, billing). The old system slowed down during busy times and caused data mismatches because it couldn't handle the heavy database traffic.</p>
+						</div>
+
+						<div class="case-study-column">
+							<h4>The Implementation</h4>
+							<p>I built a new event-driven system from scratch. I used <strong>RabbitMQ</strong> to pull in live flight data and <strong>WebSockets Pub/Sub with Redis</strong> to push instant updates to user screens. I also redesigned the database so that dashboards loading 100,000+ records would render in under two seconds.</p>
+						</div>
+
+						<div class="case-study-column">
+							<h4>Key Engineering Decision</h4>
+							<p>I separated the live screen updates from the main database writes using message queues. This kept the app fast during massive data spikes, supported a $450K+ revenue product, and allowed us to update the system without taking it offline.</p>
+						</div>
+					</div>
+				</article>
+
+				<article class="case-study-card">
+					<div class="case-study-header">
+						<span class="project-badge">AI Systems & Evals</span>
+						<h3>SEC 10-K Document Extractor & Automated Benchmarking</h3>
+						<div class="project-tech">Python · LLMs · JSON Schema · Chunking Pipelines · Evaluation Metrics</div>
+					</div>
+					
+					<div class="case-study-body">
+						<div class="case-study-column">
+							<h4>The Challenge</h4>
+							<p>Financial PDFs like 10-Ks have messy tables and footnotes that are too long for standard AI models to read all at once. This causes the models to make up numbers or match data to the wrong rows.</p>
+						</div>
+
+						<div class="case-study-column">
+							<h4>The Implementation</h4>
+							<p>Built an automated extraction pipeline implementing structural context-chunking and dynamic prompt-chaining to output strictly typed JSON schemas. Developed an automated test suite comparing parsed outputs against standardized ground-truth tables to continuously compute precision, recall, and hallucination rates across models.</p>
+						</div>
+
+						<div class="case-study-column">
+							<h4>Key Engineering Decision</h4>
+							<p>Prioritized strict schema-validation retry loops over single-turn generation. If an extraction violates the target schema, the pipeline triggers an isolated re-prompt targeted only at the invalid fields, driving overall extraction consistency above 90%.</p>
+						</div>
+					</div>
+
+					<div class="case-study-footer">
+						<a href="https://github.com/sandeepyadav3/sec-filing-extractor" target="_blank" class="text-link">Inspect Code on GitHub &rarr;</a>
+					</div>
+				</article>
+
+				<article class="case-study-card">
+					<div class="case-study-header">
+						<span class="project-badge">LLM Orchestration & WebSockets</span>
+						<h3>AI Arena: Turn-Based Multi-Model Playground</h3>
+						<div class="project-tech">Python · Hugging Face APIs · WebSockets · Gradio / FastHTML</div>
+					</div>
+					
+					<div class="case-study-body">
+						<div class="case-study-column">
+							<h4>The Challenge</h4>
+							<p>Testing AI models on logic games like Four-in-a-Row is tricky. Models often try to make illegal moves, format their answers wrong, or take too long to reply, which ruins the live game experience.</p>
+						</div>
+
+						<div class="case-study-column">
+							<h4>The Implementation</h4>
+							<p>I built an interactive game environment using WebSockets. It converts the game board into a text grid the AI can understand, and automatically blocks any illegal moves before updating the screen.</p>
+						</div>
+
+						<div class="case-study-column">
+							<h4>Key Engineering Decision</h4>
+							<p>Engineered an event-driven turn inspector tool into the game that logs exactly how long the AI takes to think, what its reasoning is, and how it handles errors. This lets developers see exactly why a model fails during gameplay.</p>
+						</div>
+					</div>
+
+					<div class="case-study-footer">
+						<a href="https://github.com/sandeepyadav3/AI-Playground" target="_blank" class="text-link">View GitHub &rarr;</a>
+						<a href="https://ai-playground-36ww.onrender.com/" target="_blank" class="text-link">Live Demo &rarr;</a>
+					</div>
+				</article>
+
+			</div>
+
+			<!-- Project Archive Table -->
+			<div class="archive-container">
+				<h3>Project Archive</h3>
+				<p class="archive-subtext">Earlier full-stack builds, APIs, and research publications.</p>
+				
+				<div class="table-responsive">
+					<table class="archive-table">
+						<thead>
+							<tr>
+								<th>Year</th>
+								<th>Project</th>
+								<th>Domain / Built For</th>
+								<th>Built With</th>
+								<th>Link</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>2024</td>
+								<td>Course Registration Engine</td>
+								<td>Academic Workload Platform</td>
+								<td>Python, Django, PostgreSQL</td>
+								<td><a href="https://spalas3.pythonanywhere.com" target="_blank">Demo</a></td>
+							</tr>
+							<tr>
+								<td>2023</td>
+								<td>Receipt Rewards Processor</td>
+								<td>Rules-Based Microservice</td>
+								<td>Python, Flask, Docker</td>
+								<td><a href="https://github.com/sandeepyadav3/Rewards-Processor" target="_blank">GitHub</a></td>
+							</tr>
+							<tr>
+								<td>2019</td>
+								<td>Fake Review Classifier (Springer)</td>
+								<td>Bot & Anomaly Detection</td>
+								<td>Python, Random Forest, NLP</td>
+								<td><a href="https://link.springer.com/chapter/10.1007/978-981-15-0936-0_42" target="_blank">Paper</a></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="container">
+            <div class="skills-category">
+                <h3>Languages</h3>
+                <div class="skill-chips">
+                    <span>Python</span><span>Ruby</span><span>Java</span><span>SQL</span><span>TypeScript</span><span>JavaScript</span>
+                </div>
             </div>
-            <div class="slide">
-                <h3>Course Registration System</h3>
-                <a href="https://spalas3.pythonanywhere.com" target="_blank">View Project</a>
-                <p>Created a business web application to manage student class availabilities. Features include course creation, registration, and requirement tracking.</p>
-                <br/>
-                <p>Demo Username: coworker</p>
-                <p>Demo Password: sandeepProject2024!</p>
+            <div class="skills-category">
+                <h3>Frameworks & Libraries</h3>
+                <div class="skill-chips">
+                    <span>Ruby on Rails</span><span>FastAPI</span><span>Django</span><span>Spring Boot</span><span>React</span><span>Vue</span><span>Node.js</span>
+                </div>
             </div>
-            <div class="slide">
-                <h3>Rewards Processor</h3>
-                <a href="https://github.com/sandeepyadav3/Rewards-Processor" target="_blank">View GitHub</a>
-                <p>Created a Flask API service to process receipt JSONs and calculate reward points based on defined rule sets.</p>
+            <div class="skills-category">
+                <h3>Data & Streaming</h3>
+                <div class="skill-chips">
+                    <span>PostgreSQL</span><span>Redis</span><span>RabbitMQ</span><span>WebSockets</span><span>MongoDB</span>
+                </div>
             </div>
-            <div class="slide">
-                <h3>Fake Review Detection</h3>
-                <p>Developed a Random Forest model (73.33% accuracy) for preventing fake reviews using device and bot detection. Published with Springer (2019).</p>
+            <div class="skills-category">
+                <h3>AI & Cloud Infrastructure</h3>
+                <div class="skill-chips">
+                    <span>AWS (EKS, EC2, Lambda)</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>LLM Orchestration</span><span>AWS Bedrock</span><span>CI/CD (GitLab)</span>
+                </div>
             </div>
-            
-            <button class="slider-btn prev">&#10094;</button>
-            <button class="slider-btn next">&#10095;</button>
         </div>
     </section>
 
@@ -192,7 +289,6 @@
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/progressbar.js"></script>
     <script src="scripts.js"></script>
 </body>
 </html>
