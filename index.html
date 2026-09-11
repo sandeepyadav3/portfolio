@@ -202,23 +202,33 @@
 					</div>
 				</article>
 
-				<article class="project-card">
-				    <header>
-				        <h3>Advanced RAG & LLM-as-Judge Evaluator</h3>
-				        <p class="tech-stack">Python • ChromaDB • LiteLLM • Gradio</p>
-				    </header>
-				    <div class="case-study-body">
-				        <div class="case-study-column">
-				            <p><strong>Architecture & Impact:</strong> Engineered a custom retrieval-augmented generation pipeline bypassing standard wrappers to manually implement query rewriting, LLM-based chunking, and intelligent reranking, tracked via a quantitative evaluation dashboard.</p>
-				            <ul>
-				                <li><strong>Advanced Retrieval Pipeline:</strong> Implemented a multi-stage retrieval architecture (Query Rewrite &rarr; Top-20 Retrieval &rarr; Merge &rarr; LLM Rerank) that improved Mean Reciprocal Rank (MRR) from 0.76 to 0.86 and nDCG to 0.84.</li>
-				                <li><strong>Quantitative AI Evaluation:</strong> Built an LLM-as-judge evaluation suite testing 150 complex queries across 7 categories, strictly measuring accuracy, completeness, and keyword coverage against a local vector store.</li>
-				            </ul>
-				            <div class="project-links">
-				                <a href="https://github.com/sandeepyadav3/Company-AI-Assistant" target="_blank" class="btn-primary">View Repository &rarr;</a>
-				            </div>
-				        </div>
-				    </div>
+				<article class="case-study-card">
+					<div class="case-study-header">
+						<span class="project-badge">AI Systems & Evals</span>
+						<h3>Advanced RAG Architecture & LLM-as-Judge Evaluator</h3>
+						<div class="project-tech">Python · ChromaDB · LiteLLM · Vector Search · IR Metrics · Gradio</div>
+					</div>
+					
+					<div class="case-study-body">
+						<div class="case-study-column">
+							<h4>The Challenge</h4>
+							<p>Standard top-k vector retrieval frequently misses facts buried deep within complex organizational files, while user typos and ambiguous follow-up queries fail to match raw chunk embeddings, resulting in incomplete answers.</p>
+						</div>
+				
+						<div class="case-study-column">
+							<h4>The Implementation</h4>
+							<p>Engineered an end-to-end RAG pipeline pairing automated query rewriting with candidate chunk merging and LLM reranking to surface buried context prior to generation. Built an evaluation suite across 150 test cases tracking objective IR ranking metrics (MRR, nDCG) alongside structured LLM-as-judge criteria (accuracy, completeness, relevance).</p>
+						</div>
+				
+						<div class="case-study-column">
+							<h4>Key Engineering Decision</h4>
+							<p>Decoupled broad candidate retrieval from context window assembly by executing dual-query retrieval (original + rewritten) and using an LLM reranker to prune the top 20 candidates down to 10. This lifted MRR from 0.76 to 0.86, improved nDCG to 0.84, and boosted keyword coverage to 96.2%.</p>
+						</div>
+					</div>
+				
+					<div class="case-study-footer">
+						<a href="https://github.com/sandeepyadav3/Company-AI-Assistant" target="_blank" class="text-link">Inspect Code on GitHub &rarr;</a>
+					</div>
 				</article>
 
 			</div>
