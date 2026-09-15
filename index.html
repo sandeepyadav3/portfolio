@@ -174,6 +174,35 @@
 
 				<article class="case-study-card">
 					<div class="case-study-header">
+						<span class="project-badge">Distributed Systems & Infrastructure</span>
+						<h3>Event-Driven Fleet Monitoring System</h3>
+						<div class="project-tech">FastAPI · Next.js · RabbitMQ · Redis · MongoDB · Kubernetes (k3d) · WebSockets</div>
+					</div>
+					
+					<div class="case-study-body">
+						<div class="case-study-column">
+							<h4>The Challenge</h4>
+							<p>Ingesting high-frequency GPS telemetry from dozens of vehicles requires handling load spikes without blocking the clients, while simultaneously serving both sub-second live map updates and durable historical audit logs without coupling the read and write paths.</p>
+						</div>
+				
+						<div class="case-study-column">
+							<h4>The Implementation</h4>
+							<p>Architected a decoupled microservices platform deployed via Kustomize/k3d. An edge API accepts payloads and returns HTTP 202, pushing them to a RabbitMQ durable queue. An at-least-once worker persists the data into MongoDB (cold log) and Redis (hot state), while an isolated WebSocket service polls Redis to push diff-based UI updates to a React/Leaflet dashboard.</p>
+						</div>
+				
+						<div class="case-study-column">
+							<h4>Key Engineering Decision</h4>
+							<p>Prioritized strict fault isolation by enforcing a one-way data flow. The ingestion API never waits on database writes, and the WebSocket server never fans out from the queue. Implemented manual RabbitMQ acknowledgments requiring both DB writes to succeed, trading rare historical duplication for guaranteed zero message loss.</p>
+						</div>
+					</div>
+				
+					<div class="case-study-footer">
+						<a href="https://github.com/sandeepyadav3/Fleet-Monitoring-System" target="_blank" class="text-link">Inspect Code on GitHub &rarr;</a>
+					</div>
+				</article>
+
+				<article class="case-study-card">
+					<div class="case-study-header">
 						<span class="project-badge">LLM Orchestration & WebSockets</span>
 						<h3>AI Arena: Turn-Based Multi-Model Playground</h3>
 						<div class="project-tech">Python · Hugging Face APIs · WebSockets · Gradio / FastHTML</div>
