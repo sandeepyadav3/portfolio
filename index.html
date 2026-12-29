@@ -35,7 +35,7 @@
     <section id="about">
         <h2>About Me</h2>
         <div class="container about-content">
-            <p>Senior Full-Stack & AI Systems Engineer with 5+ years of experience building highly concurrent distributed systems, scalable cloud infrastructure, and LLM-powered applications. Proven track record of leading 0→1 product development, managing engineering teams, and architecting mission-critical platforms that generate $450K+ in ARR.</p>
+            <p>Senior Full-Stack & AI Systems Engineer with 5+ years of experience building highly concurrent distributed systems, scalable cloud infrastructure, and production AI applications—from HIPAA-compliant healthcare AI concierges to 0→1 multi-tenant enterprise platforms generating \$450K+ in ARR.</p>
         </div>
     </section>
 
@@ -43,12 +43,33 @@
         <h2>Work Experience</h2>
         <div class="container">
             <div class="timeline">
-                
+
                 <div class="timeline-item active">
                     <div class="timeline-dot"></div>
                     <div class="timeline-header">
                         <div class="timeline-title">
-                            <h3>Software Engineer (Technical Lead)</h3>
+                            <h3>Full-Stack Developer, AI Applications & Integrations</h3>
+                            <h4>Cognitive Media AI (Remote)</h4>
+                        </div>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Oct 2026 - Present</span>
+                            <span class="timeline-toggle">&#9660;</span>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <ul>
+                            <li>Engineered and shipped <strong>HIPAA-compliant</strong> AI concierge workflows for hospitals and medical imaging clinics—covering patient check-in and medical exam procedure explainers across kiosk, tablet, and mobile layouts—reducing average front-desk check-in times by <strong>~35%</strong> while driving cross-product QA across 5 products (including CES demos) and resolving <strong>15+ critical defects</strong> within 1–2 days.</li>
+                            <li>Built a fault-tolerant reliability layer that eliminates silent check-in losses via automatic retries on failed submissions, connection-loss notices, a <strong>15-second self-restarting crash screen</strong>, and automated kiosk monitoring that flags unresponsive units within <strong>~4 minutes</strong> (down from zero detection).</li>
+                            <li>Expanded patient accessibility and intake automation by shipping live AI concierge captions (passing <strong>WCAG accessibility audits with zero errors</strong>), a single-photo insurance-card OCR reader that cuts manual intake entry time by <strong>~70%</strong>, and consistent <strong>65-language translations</strong> anchored to a 22-term medical glossary.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-header">
+                        <div class="timeline-title">
+                            <h3>Software Engineer</h3>
                             <h4>ProDIGIQ Inc.</h4>
                         </div>
                         <div class="timeline-meta">
@@ -58,7 +79,7 @@
                     </div>
                     <div class="timeline-content">
                         <ul>
-                            <li>Architected and launched a multi-tenant airport gate operations and billing platform from 0→1, scaling to $450K+ ARR within 12 months.</li>
+                            <li>Architected and launched a multi-tenant airport gate operations and billing platform from 0→1, scaling to \$450K+ ARR within 12 months.</li>
                             <li>Designed real-time flight ingestion and event-driven services using RabbitMQ, WebSockets, and AWS to support live operational workflows and external data feeds.</li>
                             <li>Built React/TypeScript operational dashboards with real-time WebSocket updates, delivering sub-2-second chart rendering across 100K+ concurrent records.</li>
                             <li>Refactored Ruby on Rails backend services and optimized PostgreSQL queries, increasing system throughput 3x and reducing API latency by 25%.</li>
@@ -138,7 +159,7 @@
 
 						<div class="case-study-column">
 							<h4>Key Engineering Decision</h4>
-							<p>I separated the live screen updates from the main database writes using message queues. This kept the app fast during massive data spikes, supported a $450K+ revenue product, and allowed us to update the system without taking it offline.</p>
+							<p>I separated the live screen updates from the main database writes using message queues. This kept the app fast during massive data spikes, supported a \$450K+ revenue product, and allowed us to update the system without taking it offline.</p>
 						</div>
 					</div>
 				</article>
@@ -267,86 +288,4 @@
 				<h3>Project Archive</h3>
 				<p class="archive-subtext">Earlier full-stack builds, APIs, and research publications.</p>
 				
-				<div class="table-responsive">
-					<table class="archive-table">
-						<thead>
-							<tr>
-								<th>Year</th>
-								<th>Project</th>
-								<th>Domain / Built For</th>
-								<th>Built With</th>
-								<th>Link</th>
-							</tr>
-						</thead>
-						<tbody>
-							<tr>
-								<td>2024</td>
-								<td>Course Registration Engine</td>
-								<td>Academic Workload Platform</td>
-								<td>Python, Django, PostgreSQL</td>
-								<td><a href="https://spalas3.pythonanywhere.com" target="_blank">Demo</a></td>
-							</tr>
-							<tr>
-								<td>2023</td>
-								<td>Receipt Rewards Processor</td>
-								<td>Rules-Based Microservice</td>
-								<td>Python, Flask, Docker</td>
-								<td><a href="https://github.com/sandeepyadav3/Rewards-Processor" target="_blank">GitHub</a></td>
-							</tr>
-							<tr>
-								<td>2019</td>
-								<td>Fake Review Classifier (Springer)</td>
-								<td>Bot & Anomaly Detection</td>
-								<td>Python, Random Forest, NLP</td>
-								<td><a href="https://link.springer.com/chapter/10.1007/978-981-15-0936-0_42" target="_blank">Paper</a></td>
-							</tr>
-						</tbody>
-					</table>
-				</div>
-			</div>
-		</div>
-	</section>
-	
-	<section id="skills">
-        <h2>Technical Skills</h2>
-        <div class="container">
-            <div class="skills-category">
-                <h3>Languages</h3>
-                <div class="skill-chips">
-                    <span>Python</span><span>Ruby</span><span>Java</span><span>SQL</span><span>TypeScript</span><span>JavaScript</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3>Frameworks & Libraries</h3>
-                <div class="skill-chips">
-                    <span>Ruby on Rails</span><span>FastAPI</span><span>Django</span><span>Spring Boot</span><span>React</span><span>Vue</span><span>Node.js</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3>Data & Streaming</h3>
-                <div class="skill-chips">
-                    <span>PostgreSQL</span><span>Redis</span><span>RabbitMQ</span><span>WebSockets</span><span>MongoDB</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3>AI & Cloud Infrastructure</h3>
-                <div class="skill-chips">
-                    <span>AWS (EKS, EC2, Lambda)</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>LLM Orchestration</span><span>AWS Bedrock</span><span>CI/CD (GitLab)</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer id="contact">
-        <div class="container">
-            <p>Contact: spala5704@gmail.com</p>
-            <a href="https://www.linkedin.com/in/spalas3/" target="_blank">
-                <img src="LinkedIn.png" alt="LinkedIn" class="linkedin-img"/>
-            </a>
-            <p class="copyright">&copy; 2026 Sandeep Pala. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="scripts.js"></script>
-</body>
-</html>
+				<div class
